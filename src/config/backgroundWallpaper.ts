@@ -9,15 +9,21 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	src: {
 		// 桌面背景图片 - 支持数组，随机选择
 		desktop: [
-			//"https://i.mukyu.ru/random?imgproxy=pixiv.nl&size=regular",
+			// "https://api.mtyqx.cn/tapi/random.php", 墨天逸
+			//"https://i.mukyu.ru/random?imgproxy=pixiv.nl&size=regular", 老哥的api挂了，换成下面的api
 			"https://t.alcy.cc/pc",
-			// "https://i.mukyu.ru/random?imgproxy=pixiv.re&size=regular",  备用接口
-			// "https://i.mukyu.ru/random?imgproxy=pixiv.cat&size=regular",
+			"https://uapis.cn/api/v1/random/image?category=acg&type=pc",
+			"https://rimg.zhuqiy.top/api/random",
+			"https://www.dmoe.cc/random.php",
+			"https://api.paugram.com/wallpaper/",
+			
 		],
 		// 移动背景图片 - 支持数组，随机选择
 		mobile: [
-			//"https://i.mukyu.ru/random?imgproxy=pixiv.nl&size=regular",
+			//"https://i.mukyu.ru/random?imgproxy=pixiv.nl&size=regular", 老哥的api挂了，换成下面的api
 			"https://t.alcy.cc/mp",
+			"https://uapis.cn/api/v1/random/image?category=acg&type=mb",
+			"https://rimg.zhuqiy.top/api/random",
 		],
 	},
 	// 横幅壁纸和全屏壁纸共享配置
@@ -59,30 +65,34 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				pauseTime: 2000,
 			},
 			// 是否显示标题下方的链接图标
-			linksEnable: false,
+			linksEnable: true,
 			// 首页横幅标题下方的链接图标（可选，支持 showName 显示文字）
 			// 图标支持 Iconify 格式：fa7-brands:github、fa7-solid:envelope、mdi:rss 等
 			links: [
 				{
 					name: "GitHub",
 					icon: "fa7-brands:github",
-					url: "https://github.com/CuteLeaf/Firefly",
+					url: "https://github.com/GrushTom",
 					showName: true,
+				},
+				{
+					name: "BiliBili",
+					icon: "fa7-brands:bilibili",
+					url: "https://space.bilibili.com/306384186",
+					showName: true,
+					
 				},
 				{
 					name: "Email",
 					icon: "fa7-solid:envelope",
-					url: "mailto:xiaye@msn.com",
+					url: "mailto:grushtom@qq.com",
+					showName: true,
 				},
 				{
-					name: "Sponsor",
-					icon: "material-symbols:favorite",
-					url: "https://blog.cuteleaf.cn/sponsor/",
-				},
-				{
-					name: "RSS",
-					icon: "fa7-solid:rss",
-					url: "/rss/",
+					name: "About Me",
+				    icon: "material-symbols:contact-page",
+					url: "https://me.grushtom.com/",
+					showName: true,
 				},
 			],
 		},
