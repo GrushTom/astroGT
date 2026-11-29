@@ -50,51 +50,51 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 		],
 	});
 
-	// 我的及其子菜单
-	links.push({
-		name: "我的",
-		url: "#",
-		icon: "material-symbols:person",
-		children: [
-			// 动态
-			LinkPresets.Dynamic,
+	// // 我的及其子菜单
+	// links.push({
+	// 	name: "我的",
+	// 	url: "#",
+	// 	icon: "material-symbols:person",
+	// 	children: [
+	// 		// 动态
+	// 		LinkPresets.Dynamic,
 
-			// 项目
-			LinkPresets.Projects,
+	// 		// 项目
+	// 		LinkPresets.Projects,
 
-			// 相册
-			LinkPresets.Gallery,
+	// 		// 相册
+	// 		LinkPresets.Gallery,
 
-			// 书签导航
-			LinkPresets.Booknav,
+	// 		// 书签导航
+	// 		LinkPresets.Booknav,
 
-			// 哔哩哔哩追番
-			LinkPresets.Bilibili,
+	// 		// 哔哩哔哩追番
+	// 		LinkPresets.Bilibili,
 
-			// 番组计划
-			LinkPresets.Bangumi,
+	// 		// 番组计划
+	// 		LinkPresets.Bangumi,
 
-			// VNDB
-			LinkPresets.VNDB,
+	// 		// VNDB
+	// 		LinkPresets.VNDB,
 
-			// MyAnimeList
-			LinkPresets.MAL,
-		],
-	});
+	// 		// MyAnimeList
+	// 		LinkPresets.MAL,
+	// 	],
+	// });
 
 	// 关于及其子菜单
-	links.push({
-		name: "关于",
-		url: "#",
-		icon: "material-symbols:info",
-		children: [
-			// 打赏
-			LinkPresets.Sponsor,
+	// links.push({
+	// 	name: "关于",
+	// 	url: "#",
+	// 	icon: "material-symbols:info",
+	// 	children: [
+	// 		// 打赏
+	// 		LinkPresets.Sponsor,
 
-			// 关于页面
-			LinkPresets.About,
-		],
-	});
+	// 		// 关于页面
+	// 		LinkPresets.About,
+	// 	],
+	// });
 
 	// 自定义导航栏链接
 	links.push({
@@ -127,6 +127,9 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				external: true,
 				icon: "material-symbols:contact-page",
 			},
+			// 番组计划
+			LinkPresets.Bangumi,
+			
 		],
 	});
 
