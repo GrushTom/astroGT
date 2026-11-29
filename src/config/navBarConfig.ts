@@ -115,12 +115,12 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 				external: true,
 				icon: "fa7-brands:bilibili",
 			},
-			{
-				name: "Firefly文档",
-				url: "https://docs-firefly.cuteleaf.cn",
-				external: true,
-				icon: "material-symbols:docs",
-			},
+			// {
+			// 	name: "Firefly文档",
+			// 	url: "https://docs-firefly.cuteleaf.cn",
+			// 	external: true,
+			// 	icon: "material-symbols:docs",
+			// },
 			{
 				name: "个人名片",
 				url: "https://me.grushtom.com/",
@@ -137,6 +137,23 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 	// 	external: true,
 	// 	icon: "material-symbols:docs",
 	// });
+	links.push({
+		name: "工具",
+		url: "#",
+		icon: "material-symbols:package",
+		children: [
+			{
+				name:"NCM解密",
+				url:"https://music.grushtom.com",
+				external: true,
+			},
+			{
+				name:"视频下载工具",
+				url:"https://snapany.com/zh/youtube-video-saver",
+				external: true,
+			}
+		],
+	});
 
 	links.push({
 		name: "开往",

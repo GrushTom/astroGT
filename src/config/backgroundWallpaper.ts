@@ -16,6 +16,8 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			"https://rimg.zhuqiy.top/api/random",
 			"https://www.dmoe.cc/random.php",
 			"https://api.paugram.com/wallpaper/",
+			"http://www.dmoe.cc/random.php?type=phone&sex=1",
+			
 			
 		],
 		// 移动背景图片 - 支持数组，随机选择
