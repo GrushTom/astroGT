@@ -11,6 +11,12 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/78252298?v=4",
 		"license": "MIT"
 	},
+	"grushtom/mcskyoverlaymaker": {
+		"description": null,
+		"language": "Python",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/78252298?v=4",
+		"license": "MIT"
+	},
 	"saicaca/fuwari": {
 		"description": "✨A static blog template built with Astro. ",
 		"language": "Astro",
